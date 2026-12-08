@@ -1,0 +1,80 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Path B trainable params: 298559
+[PathB] t=  4.0s step=  84 train=2.4425 test=2.4175
+[PathB] t=  8.0s step= 180 train=2.2848 test=2.2821
+[PathB] t= 12.0s step= 275 train=2.2119 test=2.2328
+[PathB] t= 16.1s step= 369 train=2.1686 test=2.1795
+[PathB] t= 20.1s step= 464 train=2.1063 test=2.1356
+[PathB] t= 24.1s step= 559 train=2.0606 test=2.1050
+[PathB] t= 28.1s step= 654 train=2.0307 test=2.0755
+[PathB] t= 32.2s step= 748 train=2.0034 test=2.0488
+[PathB] t= 36.2s step= 844 train=1.9800 test=2.0328
+[PathB] t= 40.2s step= 942 train=1.9563 test=2.0190
+[PathB] t= 44.2s step=1040 train=1.9318 test=2.0037
+[PathB] t= 48.2s step=1132 train=1.9221 test=1.9944
+[PathB] t= 52.3s step=1224 train=1.9114 test=1.9855
+[PathB] t= 56.3s step=1319 train=1.8945 test=1.9746
+Path C trainable params: 298559
+[PathC] t=  4.0s step= 258 train=2.1944 test=2.2203
+[PathC] t=  8.0s step= 518 train=2.0306 test=2.0573
+[PathC] t= 12.0s step= 785 train=1.9269 test=1.9775
+[PathC] t= 16.0s step=1062 train=1.8633 test=1.9393
+[PathC] t= 20.0s step=1327 train=1.8200 test=1.9182
+[PathC] t= 24.0s step=1591 train=1.7815 test=1.8967
+[PathC] t= 28.0s step=1868 train=1.7529 test=1.8803
+[PathC] t= 32.0s step=2136 train=1.7404 test=1.8671
+[PathC] t= 36.1s step=2400 train=1.7188 test=1.8571
+[PathC] t= 40.1s step=2672 train=1.7019 test=1.8460
+[PathC] t= 44.1s step=2944 train=1.6878 test=1.8338
+[PathC] t= 48.1s step=3218 train=1.6732 test=1.8285
+[PathC] t= 52.1s step=3476 train=1.6591 test=1.8233
+[PathC] t= 56.1s step=3731 train=1.6552 test=1.8138
+OAERC trainable params: 298647
+[OAERC] t=  4.0s step= 158 train=2.0130 test=2.0667
+[OAERC] t=  8.0s step= 326 train=1.8802 test=1.9721
+[OAERC] t= 12.0s step= 499 train=1.8182 test=1.9308
+[OAERC] t= 16.0s step= 669 train=1.7820 test=1.8988
+[OAERC] t= 20.0s step= 836 train=1.7556 test=1.8791
+[OAERC] t= 24.1s step=1005 train=1.7249 test=1.8616
+[OAERC] t= 28.1s step=1172 train=1.7082 test=1.8518
+[OAERC] t= 32.1s step=1342 train=1.6990 test=1.8513
+[OAERC] t= 36.1s step=1513 train=1.6744 test=1.8312
+[OAERC] t= 40.1s step=1679 train=1.6713 test=1.8213
+[OAERC] t= 44.1s step=1845 train=1.6662 test=1.8151
+[OAERC] t= 48.1s step=2017 train=1.6480 test=1.8140
+[OAERC] t= 52.1s step=2191 train=1.6465 test=1.8047
+[OAERC] t= 56.1s step=2364 train=1.6371 test=1.7921
+{
+ "AERC": {
+  "params": 297399,
+  "steps": 4184,
+  "final_train": 1.5929221980123789,
+  "final_test": 1.7851074735323589
+ },
+ "PathA": {
+  "params": 292620,
+  "steps": 203,
+  "final_train": 2.0396459565424694,
+  "final_test": 2.062790632247925
+ },
+ "PathB": {
+  "params": 298559,
+  "steps": 1406,
+  "final_train": 1.8945150599979412,
+  "final_test": 1.974641740322113
+ },
+ "PathC": {
+  "params": 298559,
+  "steps": 3944,
+  "final_train": 1.6551788565312255,
+  "final_test": 1.8137942949930828
+ },
+ "OAERC": {
+  "params": 298647,
+  "steps": 2532,
+  "final_train": 1.6370900505622954,
+  "final_test": 1.792112112045288
+ }
+}
+saved /tmp/attn_compare/loss_curves.png
+EXIT=0

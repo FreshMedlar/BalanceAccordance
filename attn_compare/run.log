@@ -1,0 +1,42 @@
+vocab=39 chars=1115394 train=1003854 val=111540
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+AERC trainable params: 297399
+[AERC] t=  4.0s step= 256 train=1.9261 test=2.0013
+[AERC] t=  8.0s step= 537 train=1.7863 test=1.9178
+[AERC] t= 12.0s step= 817 train=1.7391 test=1.8802
+[AERC] t= 16.0s step=1098 train=1.6985 test=1.8639
+[AERC] t= 20.0s step=1379 train=1.6766 test=1.8424
+[AERC] t= 24.0s step=1660 train=1.6636 test=1.8260
+[AERC] t= 28.0s step=1941 train=1.6355 test=1.8159
+[AERC] t= 32.0s step=2222 train=1.6292 test=1.8105
+[AERC] t= 36.0s step=2503 train=1.6158 test=1.7983
+[AERC] t= 40.1s step=2784 train=1.6130 test=1.7929
+[AERC] t= 44.1s step=3065 train=1.6034 test=1.7888
+[AERC] t= 48.1s step=3346 train=1.6024 test=1.7904
+[AERC] t= 52.1s step=3627 train=1.5931 test=1.7822
+[AERC] t= 56.1s step=3908 train=1.5929 test=1.7851
+Path A trainable params: 292620
+[PathA] t=  4.6s step=  16 train=3.0030 test=2.6852
+[PathA] t= 11.3s step=  17 train=2.9733 test=2.6867
+[PathA] t= 19.3s step=  18 train=2.9468 test=2.6654
+[PathA] t= 27.9s step=  19 train=2.9221 test=2.6483
+[PathA] t= 36.2s step=  20 train=2.8932 test=2.6310
+[PathA] t= 44.5s step=  21 train=2.8665 test=2.6204
+[PathA] t= 52.9s step=  22 train=2.8420 test=2.6104
+[PathA] t= 61.2s step=  23 train=2.8177 test=2.5985
+{
+ "AERC": {
+  "params": 297399,
+  "steps": 4184,
+  "final_train": 1.5929221980123789,
+  "final_test": 1.7851074735323589
+ },
+ "PathA": {
+  "params": 292620,
+  "steps": 23,
+  "final_train": 2.81767087044654,
+  "final_test": 2.5985042254130044
+ }
+}
+saved /tmp/attn_compare/loss_curves.png
+EXIT=0

@@ -1,0 +1,32 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Path A trainable params: 292620
+[PathA] t=  4.0s step=  14 train=3.0761 test=2.6859
+[PathA] t=  8.2s step=  28 train=2.6796 test=2.4829
+[PathA] t= 12.3s step=  42 train=2.4986 test=2.3731
+[PathA] t= 16.4s step=  56 train=2.4045 test=2.3308
+[PathA] t= 20.5s step=  70 train=2.3341 test=2.2695
+[PathA] t= 24.7s step=  84 train=2.2717 test=2.2401
+[PathA] t= 28.8s step=  98 train=2.2218 test=2.1992
+[PathA] t= 33.0s step= 112 train=2.1919 test=2.1715
+[PathA] t= 37.1s step= 126 train=2.1543 test=2.1474
+[PathA] t= 41.3s step= 140 train=2.1468 test=2.1226
+[PathA] t= 45.4s step= 154 train=2.1145 test=2.1025
+[PathA] t= 49.5s step= 168 train=2.0984 test=2.0887
+[PathA] t= 53.7s step= 182 train=2.0761 test=2.0784
+[PathA] t= 57.8s step= 196 train=2.0396 test=2.0628
+{
+ "AERC": {
+  "params": 297399,
+  "steps": 4184,
+  "final_train": 1.5929221980123789,
+  "final_test": 1.7851074735323589
+ },
+ "PathA": {
+  "params": 292620,
+  "steps": 203,
+  "final_train": 2.0396459565424694,
+  "final_test": 2.062790632247925
+ }
+}
+saved /tmp/attn_compare/loss_curves.png
+EXIT=0

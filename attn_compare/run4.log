@@ -1,0 +1,56 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+OAERC-skip params: 280619
+[OAERCskip] t=  4.0s step= 114 train=2.0908 test=2.0891
+[OAERCskip] t=  8.1s step= 242 train=1.9175 test=1.9870
+[OAERCskip] t= 12.1s step= 370 train=1.8451 test=1.9341
+[OAERCskip] t= 16.1s step= 500 train=1.7924 test=1.8952
+[OAERCskip] t= 20.1s step= 629 train=1.7523 test=1.8592
+[OAERCskip] t= 24.1s step= 757 train=1.7261 test=1.8354
+[OAERCskip] t= 28.1s step= 885 train=1.7060 test=1.8262
+[OAERCskip] t= 32.1s step=1013 train=1.6900 test=1.8067
+[OAERCskip] t= 36.1s step=1141 train=1.6684 test=1.7967
+[OAERCskip] t= 40.2s step=1266 train=1.6549 test=1.7941
+[OAERCskip] t= 44.2s step=1390 train=1.6391 test=1.7794
+[OAERCskip] t= 48.2s step=1519 train=1.6285 test=1.7691
+[OAERCskip] t= 52.2s step=1648 train=1.6082 test=1.7613
+[OAERCskip] t= 56.2s step=1777 train=1.6070 test=1.7567
+{
+ "AERC": {
+  "params": 297399,
+  "steps": 4184,
+  "final_train": 1.5929221980123789,
+  "final_test": 1.7851074735323589
+ },
+ "PathA": {
+  "params": 292620,
+  "steps": 203,
+  "final_train": 2.0396459565424694,
+  "final_test": 2.062790632247925
+ },
+ "PathB": {
+  "params": 298559,
+  "steps": 1406,
+  "final_train": 1.8945150599979412,
+  "final_test": 1.974641740322113
+ },
+ "PathC": {
+  "params": 298559,
+  "steps": 3944,
+  "final_train": 1.6551788565312255,
+  "final_test": 1.8137942949930828
+ },
+ "OAERC": {
+  "params": 298647,
+  "steps": 2532,
+  "final_train": 1.6370900505622954,
+  "final_test": 1.792112112045288
+ },
+ "OAERCskip": {
+  "params": 280619,
+  "steps": 1896,
+  "final_train": 1.6069836946850782,
+  "final_test": 1.7567328015963237
+ }
+}
+saved /tmp/attn_compare/loss_curves.png
+EXIT=0
